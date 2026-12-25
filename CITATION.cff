@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite this research, please cite the Zenodo discussion paper using the citation below."
+title: "The Open Future: A Strategic Proposition for Superintelligence"
+authors:
+  - family-names: "Shokrieh"
+    given-names: "Farid"
+    orcid: "https://orcid.org/0009-0001-9048-5640"
+version: "0.6"
+url: "https://github.com/faridshokrieh/the-open-future"
+preferred-citation:
+  type: generic
+  title: "The Open Future: A Strategic Proposition for Superintelligence"
+  authors:
+    - family-names: "Shokrieh"
+      given-names: "Farid"
+      orcid: "https://orcid.org/0009-0001-9048-5640"
+  year: 2026
+  version: "0.6"
+  doi: "10.5281/zenodo.25446205"
+  url: "https://doi.org/10.5281/zenodo.25446205"
+  notes: "Conceptual discussion paper; not peer reviewed."
