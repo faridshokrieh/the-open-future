@@ -29,14 +29,32 @@ It is a conditional, conceptual proposition rather than a moral demand, a predic
 
 The manuscript develops seven comparative hypotheses and a research agenda. It reports no original experimental or simulation results and has not undergone independent peer review. The author's AI-assistance disclosure is included in the manuscript.
 
+## Research index
+
+The seven independent research threads below correspond to the seven hypotheses in Section 9 of v0.6. Each contains the original hypothesis, theoretical foundations and assumptions, open questions, strong counterarguments, proposed empirical tests and criteria for evidence that would weaken the scoped prediction.
+
+| Hypothesis / discussion | Focus |
+| --- | --- |
+| [H1 — Exploration (#1)](https://github.com/faridshokrieh/the-open-future/issues/1) | Independent variation, discovery and the exploration–exploitation balance. |
+| [H2 — Coordination and Resource Access (#2)](https://github.com/faridshokrieh/the-open-future/issues/2) | Consequence visibility, resource access and the costs of shared coordination. |
+| [H3 — Resilience (#3)](https://github.com/faridshokrieh/the-open-future/issues/3) | Modularity, redundancy, failure propagation and recovery. |
+| [H4 — Planetary Foundations (#4)](https://github.com/faridshokrieh/the-open-future/issues/4) | Ecological and infrastructural integrity as a foundation for development. |
+| [H5 — Institutional Learning and Transition (#5)](https://github.com/faridshokrieh/the-open-future/issues/5) | Direct assistance, capability transfer and independent institutional adaptation. |
+| [H6 — Architectural Complementarity (#6)](https://github.com/faridshokrieh/the-open-future/issues/6) | Comparative developmental potential and lifecycle costs of different intelligence architectures. |
+| [H7 — Accountability and Revisable Governance (#7)](https://github.com/faridshokrieh/the-open-future/issues/7) | Causal responsibility, review, rule revision and coordination without discretionary monopoly. |
+
+These are open, unassigned research questions, not established findings or a vote on the paper. Compare capable centralized, distributed and hybrid architectures with meaningful comparators and explicit resource costs, time horizons and relevant uncertainties. Contributions that challenge the proposed architecture or report null and negative results are welcome.
+
+The `question` and `help wanted` labels identify the open research agenda; H1–H7 provide its stable thematic identifiers. See [Contributing](CONTRIBUTING.md) and the [versioning and research integrity protocol](VERSIONING.md).
+
 ## Contribute to the inquiry
 
 Questions, objections, relevant literature, alternative hypotheses and prospective empirical tests are welcome. Use [Issues](https://github.com/faridshokrieh/the-open-future/issues) for a focused discussion, or propose a change through a pull request.
 
-See [contribution guidelines](CONTRIBUTING.md). The published version is preserved separately from proposed revisions. Contributions to the discussion do not automatically become part of the author's manuscript.
+See [contribution guidelines](CONTRIBUTING.md). The archived v0.6 manuscript is preserved unchanged; research contributions and proposed amendments are separate. Contributions to the discussion do not automatically become part of the author's manuscript. Follow the [versioning protocol](VERSIONING.md) for all proposed manuscript revisions; no new paper version is currently being developed.
 
 ## Citation
 
 Shokrieh, F. (2026). *The Open Future: A Strategic Proposition for Superintelligence*. Discussion paper, v0.6. https://doi.org/10.5281/zenodo.25446205
 
-Use the Zenodo record for its final citation details and applicable license.
+Author ORCID: [0009-0001-9048-5640](https://orcid.org/0009-0001-9048-5640). See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and the Zenodo record for the definitive bibliographic details and applicable license.
